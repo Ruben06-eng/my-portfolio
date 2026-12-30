@@ -87,13 +87,24 @@ header {
 .hero {
   background: linear-gradient(135deg, var(--teal) 0%, #2f7063 100%);
   color: var(--white);
-  padding: 110px 20px;
+  padding: 100px 20px;
   text-align: center;
 }
 
 .hero-content {
   max-width: 800px;
   margin: 0 auto;
+}
+
+/* Profile Photo */
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--lime);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  margin-bottom: 18px;
 }
 
 .tagline {
@@ -306,7 +317,7 @@ header {
   font-size: 1.1rem;
 }
 
-/* Personal Background Grid */
+/* Personal Profile Grid */
 .info-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
